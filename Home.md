@@ -1,4 +1,4 @@
-The Editable Views module allows you to turn a view into a form, where fields on entities can be edited and saved.
+The **Editable Views** module allows you to turn a view into a form, where fields on entities can be edited and saved.
 
 Each FieldAPI field provides an editable field handler to Views. These must be used with a special editable style plugin: currently this only exists for tables and an unformatted plugin.
 
